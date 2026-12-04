@@ -79,6 +79,31 @@ Todas as configurações agênticas usam **o mesmo prompt, as mesmas ferramentas
 5. **RSFT não fecha a distância restante** (E5 = E4, p = 1,0): as amostras vieram das mesmas perguntas já usadas no SFT. A distância até o E3 está na **interpretação** dos trechos (mesma evidência recuperada, ~88%), sobretudo em `multi_hop` — limite de capacidade do modelo de 3B.
 6. **Juiz:** a nota esperada (TrustJudge) concorda mais com o humano que a nota discreta (93,5% vs 89,1% de concordância; κ 0,87 vs 0,78).
 
+## Notebooks
+
+Os notebooks são diários do projeto: cada seção começa com a pergunta que ela responde, explica as decisões antes do código e interpreta os resultados depois. Os links abaixo abrem no **nbviewer**, onde a navegação entre seções funciona (o visualizador de notebooks do GitHub não navega dentro do arquivo).
+
+**01 · Ingestão do corpus** — [![Ver no nbviewer](https://img.shields.io/badge/ver%20no-nbviewer-orange?logo=jupyter)](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb)
+
+- [0. Setup](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb#0.-Setup)
+- [1. O corpus](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb#1.-O-corpus)
+- [2. Extração e normalização](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb#2.-Extra%C3%A7%C3%A3o-e-normaliza%C3%A7%C3%A3o)
+- [3. Chunking por artigo](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb#3.-Chunking-por-artigo)
+- [4. Execução e conferência](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb#4.-Execu%C3%A7%C3%A3o-e-confer%C3%AAncia)
+- [5. Problemas encontrados nos PDFs](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/01_ingestao_corpus.ipynb#5.-Problemas-encontrados-nos-PDFs)
+
+**02 · Índice, agente, dataset, avaliação e treino** — [![Ver no nbviewer](https://img.shields.io/badge/ver%20no-nbviewer-orange?logo=jupyter)](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb) [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb)
+
+- [0. Visão geral](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#0.-Vis%C3%A3o-geral)
+- [1. Índice híbrido](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#1.-%C3%8Dndice-h%C3%ADbrido)
+- [2. O agente e os baselines sem agente](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#2.-O-agente-e-os-baselines-sem-agente)
+- [3. Dataset de avaliação e de treino](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#3.-Dataset-de-avalia%C3%A7%C3%A3o-e-de-treino)
+- [4. Como avaliar: juiz, métricas e estatística](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#4.-Como-avaliar:-juiz,-m%C3%A9tricas-e-estat%C3%ADstica)
+- [5. Baselines no teste completo (E0–E3)](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#5.-Baselines-no-teste-completo-%28E0%E2%80%93E3%29)
+- [6. LoRA: destilação com trajetórias filtradas (E4)](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#6.-LoRA:-destila%C3%A7%C3%A3o-com-trajet%C3%B3rias-filtradas-%28E4%29)
+- [7. RSFT: o modelo aprendendo com os próprios acertos (E5)](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#7.-RSFT:-o-modelo-aprendendo-com-os-pr%C3%B3prios-acertos-%28E5%29)
+- [8. Limitações e próximos passos](https://nbviewer.org/github/RobertorNeto/LoRA-Qwen-2.5-3B/blob/main/notebooks/02_rag_agente_dataset.ipynb#8.-Limita%C3%A7%C3%B5es-e-pr%C3%B3ximos-passos)
+
 ## Estrutura do repositório
 
 ```
