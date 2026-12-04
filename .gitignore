@@ -1,0 +1,11 @@
+# segredos e ambiente
+.env
+*.key
+# pesos e caches (grandes demais para o git)
+*.safetensors
+*.bin
+*.npy
+modelos/
+indice/
+__pycache__/
+.ipynb_checkpoints/
